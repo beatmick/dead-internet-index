@@ -221,3 +221,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+'n# Project data'ndata/'n*.parquet'n*.jsonl

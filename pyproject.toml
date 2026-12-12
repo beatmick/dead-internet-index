@@ -1,0 +1,24 @@
+[project]
+name = "dead-internet-index"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mikail Çakmak", email = "mikailcakmak2323@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "polars>=2.2.0",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+]
+
+[project.scripts]
+dead-internet-index = "dead_internet_index:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
