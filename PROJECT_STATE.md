@@ -19,8 +19,8 @@ Quantify the minimum share of documents that have departed from pre-LLM (`2019â€
 ---
 
 ## 2. Tech Stack & Repo Layout
-* **Environment:** Python managed via `uv` (`uv run python ...`).
-* **Core libraries:** `polars` (no `pandas`), `numpy`, `scipy.sparse`, `scipy.stats`, `matplotlib`.
+* **Environment:** Python managed via `uv`.
+* **Core libraries:** `polars`, `numpy`, `scipy.sparse`, `scipy.stats`, `matplotlib`.
 * **Standard corpus schema** expected by `src/model/estimator.py`:
   * `domain` column (e.g., `field` on arXiv, `subreddit` on Reddit)
   * `year_month` (`YYYY-MM`; `year` and `quarter` are auto-derived by `clean_and_tokenize`)
